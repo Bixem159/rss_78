@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-19T19:26:01.244557+00:00",
+  "updatedAt": "2026-12-19T22:39:15.695875+00:00",
   "events": [
     {
       "id": "401879204",
@@ -679,12 +679,12 @@
           "tickets": [
             {
               "id": "7188359",
-              "summary": "Tickets as low as $270",
+              "summary": "Tickets as low as $263",
               "description": "Arsenal vs Manchester United",
               "maxPrice": 60587.0,
-              "startingPrice": 270.0,
-              "numberAvailable": 4189,
-              "totalPostings": 1472,
+              "startingPrice": 263.0,
+              "numberAvailable": 4064,
+              "totalPostings": 1406,
               "links": [
                 {
                   "rel": [
@@ -1558,12 +1558,12 @@
           "tickets": [
             {
               "id": "7188721",
-              "summary": "Tickets as low as $127",
+              "summary": "Tickets as low as $126",
               "description": "Manchester United vs Nottingham Forest",
               "maxPrice": 7662.0,
-              "startingPrice": 127.0,
-              "numberAvailable": 5930,
-              "totalPostings": 2131,
+              "startingPrice": 126.0,
+              "numberAvailable": 5928,
+              "totalPostings": 2129,
               "links": [
                 {
                   "rel": [
@@ -2203,8 +2203,8 @@
               "description": "Manchester United vs Sunderland",
               "maxPrice": 7662.0,
               "startingPrice": 129.0,
-              "numberAvailable": 7130,
-              "totalPostings": 2622,
+              "numberAvailable": 7132,
+              "totalPostings": 2623,
               "links": [
                 {
                   "rel": [
@@ -2844,8 +2844,8 @@
               "description": "Brighton and Hove Albion vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 308.0,
-              "numberAvailable": 313,
-              "totalPostings": 101,
+              "numberAvailable": 315,
+              "totalPostings": 102,
               "links": [
                 {
                   "rel": [
@@ -3399,8 +3399,8 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 8513.0,
               "startingPrice": 119.0,
-              "numberAvailable": 5652,
-              "totalPostings": 2002,
+              "numberAvailable": 5648,
+              "totalPostings": 1996,
               "links": [
                 {
                   "rel": [
