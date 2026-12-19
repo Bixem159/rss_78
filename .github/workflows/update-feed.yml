@@ -1,4 +1,4 @@
-name: Update Telegram RSS Feeds
+name: Update Telegram RSS & Man Utd Feeds
 
 on:
   schedule:
@@ -21,8 +21,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate RSS feeds
+      - name: Generate Telegram RSS feeds
         run: python generate_feed.py
+
+      - name: Generate Manchester United schedule feed
+        run: python generate_manutd.py || echo "Man Utd fetch skipped"
 
       - name: Commit feeds if changed
         run: |
@@ -33,5 +36,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add feeds
-          git commit -m "Update RSS feeds"
+          git commit -m "Update RSS & football feeds"
           git push
