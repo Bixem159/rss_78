@@ -1,6 +1,6 @@
 # rss_78
 
-Tự động tạo nhiều file RSS 2.0 (`feeds/<ten_kenh>.xml`) từ các kênh Telegram công khai bằng **GitHub Actions** (chạy mỗi 20 phút, không cần thư viện ngoài).
+Tự động tạo nhiều file RSS 2.0 (`feeds/<ten_kenh>.xml`) từ các kênh Telegram công khai bằng **GitHub Actions** (chạy mỗi 2 giờ, không cần thư viện ngoài).
 
 ## Thêm kênh Telegram mới
 Mở file **`channels.txt`** và thêm 1 username mỗi dòng (không cần dấu `@`), ví dụ:
