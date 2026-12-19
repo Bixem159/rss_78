@@ -15,6 +15,8 @@ from pathlib import Path
 
 TEAM_ID = "360"  # Manchester United
 ENDPOINTS = [
+    f"https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/{TEAM_ID}/schedule?fixture=true",
+    f"https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/{TEAM_ID}/schedule?fixture=true",
     f"https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/{TEAM_ID}/schedule",
     f"https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/{TEAM_ID}/schedule",
 ]
