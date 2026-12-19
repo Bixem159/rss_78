@@ -1,21 +1,15 @@
-# quantin-rss
+# rss_78
 
-Tự động tạo file **`feed.xml` (RSS 2.0)** từ kênh Telegram công khai `https://t.me/s/quantin` bằng **GitHub Actions** (chạy mỗi 20 phút, không cần thư viện ngoài).
+Tự động tạo nhiều file RSS 2.0 (`feeds/<ten_kenh>.xml`) từ các kênh Telegram công khai bằng **GitHub Actions** (chạy mỗi 20 phút, không cần thư viện ngoài).
 
-## Cách đưa lên GitHub (3 bước)
-1. Tạo 1 repo public mới trên GitHub (ví dụ: `Bixem159/quantin-rss`).
-2. Push thư mục này lên nhánh `main`:
-   ```powershell
-   git init -b main
-   git add .
-   git commit -m "Initial quantin RSS workflow"
-   git remote add origin https://github.com/Bixem159/quantin-rss.git
-   git push -u origin main
-   ```
-3. Vào tab **Actions** trên GitHub → chọn **Update Telegram RSS Feed** → bấm **Run workflow** lần đầu.
-
-## Link RSS trực tiếp sau khi chạy xong
+## Thêm kênh Telegram mới
+Mở file **`channels.txt`** và thêm 1 username mỗi dòng (không cần dấu `@`), ví dụ:
 ```text
-https://raw.githubusercontent.com/Bixem159/quantin-rss/main/feed.xml
+quantin
+kenh_khac
 ```
-*(Đổi `Bixem159/quantin-rss` theo tên repo thực tế của bạn.)*
+GitHub Actions sẽ tự tạo file `feeds/<ten_kenh>.xml` tương ứng.
+
+## Link RSS trực tiếp
+- `quantin`: `https://raw.githubusercontent.com/Bixem159/rss_78/main/feeds/quantin.xml`
+- Kênh khác: `https://raw.githubusercontent.com/Bixem159/rss_78/main/feeds/<ten_kenh>.xml`

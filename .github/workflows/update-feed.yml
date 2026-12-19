@@ -1,4 +1,4 @@
-name: Update Telegram RSS Feed
+name: Update Telegram RSS Feeds
 
 on:
   schedule:
@@ -21,20 +21,17 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate feed.xml
-        env:
-          TELEGRAM_CHANNEL: quantin
-          OUTPUT_FILE: feed.xml
+      - name: Generate RSS feeds
         run: python generate_feed.py
 
-      - name: Commit feed.xml if changed
+      - name: Commit feeds if changed
         run: |
-          if git diff --quiet feed.xml && [ -z "$(git ls-files --others --exclude-standard feed.xml)" ]; then
-            echo "No changes to feed.xml"
+          if git diff --quiet feeds && [ -z "$(git ls-files --others --exclude-standard feeds)" ]; then
+            echo "No changes to feeds/"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add feed.xml
-          git commit -m "Update feed.xml"
+          git add feeds
+          git commit -m "Update RSS feeds"
           git push

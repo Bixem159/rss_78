@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate an RSS 2.0 feed (feed.xml) from the public Telegram channel web preview."""
+"""Generate RSS 2.0 feeds (feeds/<channel>.xml) from public Telegram channels."""
 
 from __future__ import annotations
 
@@ -11,11 +11,19 @@ import sys
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from pathlib import Path
 
-CHANNEL = os.environ.get("TELEGRAM_CHANNEL", "quantin").strip().lstrip("@")
-SOURCE_URL = f"https://t.me/s/{CHANNEL}"
-CHANNEL_URL = f"https://t.me/{CHANNEL}"
-OUTPUT_FILE = os.environ.get("OUTPUT_FILE", "feed.xml")
+CHANNELS_FILE = Path(os.environ.get("CHANNELS_FILE", "channels.txt"))
+OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "feeds"))
+
+
+def load_channels(path: Path) -> list[str]:
+    channels: list[str] = []
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        line = raw.split("#", 1)[0].strip().lstrip("@")
+        if line and line not in channels:
+            channels.append(line)
+    return channels
 
 
 def fetch_html(url: str) -> str:
@@ -49,14 +57,14 @@ def make_title(text: str, post_id: str) -> str:
     return first_line
 
 
-def parse_posts(doc: str) -> tuple[str, list[dict]]:
+def parse_posts(channel: str, doc: str) -> tuple[str, list[dict]]:
     title_match = re.search(
         r'<meta\s+property="og:title"\s+content="([^"]+)"', doc, flags=re.I
     )
     feed_title = (
         htmllib.unescape(title_match.group(1)).strip()
         if title_match
-        else f"Telegram @{CHANNEL}"
+        else f"Telegram @{channel}"
     )
 
     items: list[dict] = []
@@ -106,18 +114,19 @@ def parse_posts(doc: str) -> tuple[str, list[dict]]:
     return feed_title, items
 
 
-def build_rss(feed_title: str, items: list[dict]) -> bytes:
+def build_rss(channel: str, feed_title: str, items: list[dict]) -> bytes:
+    channel_url = f"https://t.me/{channel}"
     rss = ET.Element("rss", {"version": "2.0"})
-    channel = ET.SubElement(rss, "channel")
-    ET.SubElement(channel, "title").text = feed_title
-    ET.SubElement(channel, "link").text = CHANNEL_URL
-    ET.SubElement(channel, "description").text = f"RSS feed generated from {CHANNEL_URL}"
-    ET.SubElement(channel, "language").text = "vi"
+    ch = ET.SubElement(rss, "channel")
+    ET.SubElement(ch, "title").text = feed_title
+    ET.SubElement(ch, "link").text = channel_url
+    ET.SubElement(ch, "description").text = f"RSS feed generated from {channel_url}"
+    ET.SubElement(ch, "language").text = "vi"
     if items:
-        ET.SubElement(channel, "lastBuildDate").text = items[0]["pub_date"]
+        ET.SubElement(ch, "lastBuildDate").text = items[0]["pub_date"]
 
     for item in items:
-        el = ET.SubElement(channel, "item")
+        el = ET.SubElement(ch, "item")
         ET.SubElement(el, "title").text = item["title"]
         ET.SubElement(el, "link").text = item["link"]
         guid = ET.SubElement(el, "guid", {"isPermaLink": "true"})
@@ -132,24 +141,38 @@ def build_rss(feed_title: str, items: list[dict]) -> bytes:
             )
 
     ET.indent(rss, space="  ")
-    return b'<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(
-        rss, encoding="utf-8", xml_declaration=False
-    ) + b"\n"
+    return (
+        b'<?xml version="1.0" encoding="UTF-8"?>\n'
+        + ET.tostring(rss, encoding="utf-8", xml_declaration=False)
+        + b"\n"
+    )
 
 
 def main() -> int:
-    doc = fetch_html(SOURCE_URL)
-    feed_title, items = parse_posts(doc)
-    if not items:
-        print(f"No posts parsed from {SOURCE_URL}", file=sys.stderr)
+    channels = load_channels(CHANNELS_FILE)
+    if not channels:
+        print(f"No channels found in {CHANNELS_FILE}", file=sys.stderr)
         return 1
 
-    xml_bytes = build_rss(feed_title, items)
-    with open(OUTPUT_FILE, "wb") as f:
-        f.write(xml_bytes)
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    errors = 0
 
-    print(f"Wrote {len(items)} items to {OUTPUT_FILE} (channel: {feed_title})")
-    return 0
+    for channel in channels:
+        source_url = f"https://t.me/s/{channel}"
+        out_path = OUTPUT_DIR / f"{channel}.xml"
+        try:
+            doc = fetch_html(source_url)
+            feed_title, items = parse_posts(channel, doc)
+            if not items:
+                print(f"[WARN] No posts parsed for @{channel}", file=sys.stderr)
+                continue
+            out_path.write_bytes(build_rss(channel, feed_title, items))
+            print(f"[OK] @{channel}: {len(items)} items -> {out_path} ({feed_title})")
+        except Exception as exc:
+            errors += 1
+            print(f"[ERR] @{channel}: {exc}", file=sys.stderr)
+
+    return 1 if errors == len(channels) else 0
 
 
 if __name__ == "__main__":

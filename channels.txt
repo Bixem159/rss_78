@@ -1,0 +1,2 @@
+# Mỗi dòng 1 username kênh Telegram công khai (không cần @)
+quantin
