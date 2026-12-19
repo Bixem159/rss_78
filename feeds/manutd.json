@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-19T15:15:44.503723+00:00",
+  "updatedAt": "2026-12-19T19:26:01.244557+00:00",
   "events": [
     {
       "id": "401879204",
@@ -342,7 +342,7 @@
                 "favorite": false,
                 "underdog": true,
                 "moneyLine": 600,
-                "spreadOdds": -130.0,
+                "spreadOdds": -135.0,
                 "open": {
                   "favorite": false,
                   "pointSpread": {
@@ -372,12 +372,12 @@
                     "american": "+1.5"
                   },
                   "spread": {
-                    "value": 1.76,
-                    "displayValue": "10/13",
-                    "alternateDisplayValue": "-130",
-                    "decimal": 1.76,
-                    "fraction": "10/13",
-                    "american": "-130"
+                    "value": 1.74,
+                    "displayValue": "20/27",
+                    "alternateDisplayValue": "-135",
+                    "decimal": 1.74,
+                    "fraction": "20/27",
+                    "american": "-135"
                   },
                   "moneyLine": {
                     "value": 7.0,
@@ -679,12 +679,12 @@
           "tickets": [
             {
               "id": "7188359",
-              "summary": "Tickets as low as $240",
+              "summary": "Tickets as low as $270",
               "description": "Arsenal vs Manchester United",
               "maxPrice": 60587.0,
-              "startingPrice": 240.0,
-              "numberAvailable": 5119,
-              "totalPostings": 1872,
+              "startingPrice": 270.0,
+              "numberAvailable": 4189,
+              "totalPostings": 1472,
               "links": [
                 {
                   "rel": [
@@ -1237,14 +1237,14 @@
                 "name": "DraftKings",
                 "priority": 1
               },
-              "details": "MAN +110",
+              "details": "MAN +115",
               "overUnder": 2.5,
               "spread": -0.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
-                "moneyLine": 220,
-                "spreadOdds": -155.0,
+                "moneyLine": 225,
+                "spreadOdds": -150.0,
                 "open": {
                   "favorite": false,
                   "pointSpread": {
@@ -1274,20 +1274,20 @@
                     "american": "+0.5"
                   },
                   "spread": {
-                    "value": 1.64,
-                    "displayValue": "20/31",
-                    "alternateDisplayValue": "-155",
-                    "decimal": 1.64,
-                    "fraction": "20/31",
-                    "american": "-155"
+                    "value": 1.66,
+                    "displayValue": "4/6",
+                    "alternateDisplayValue": "-150",
+                    "decimal": 1.66,
+                    "fraction": "4/6",
+                    "american": "-150"
                   },
                   "moneyLine": {
-                    "value": 3.2,
-                    "displayValue": "11/5",
-                    "alternateDisplayValue": "+220",
-                    "decimal": 3.2,
-                    "fraction": "11/5",
-                    "american": "+220"
+                    "value": 3.25,
+                    "displayValue": "9/4",
+                    "alternateDisplayValue": "+225",
+                    "decimal": 3.25,
+                    "fraction": "9/4",
+                    "american": "+225"
                   }
                 },
                 "team": {
@@ -1301,7 +1301,7 @@
               "homeTeamOdds": {
                 "favorite": true,
                 "underdog": false,
-                "moneyLine": 110,
+                "moneyLine": 115,
                 "spreadOdds": 100.0,
                 "open": {
                   "favorite": true,
@@ -1340,12 +1340,12 @@
                     "american": "+100"
                   },
                   "moneyLine": {
-                    "value": 2.1,
-                    "displayValue": "11/10",
-                    "alternateDisplayValue": "+110",
-                    "decimal": 2.1,
-                    "fraction": "11/10",
-                    "american": "+110"
+                    "value": 2.15,
+                    "displayValue": "23/20",
+                    "alternateDisplayValue": "+115",
+                    "decimal": 2.15,
+                    "fraction": "23/20",
+                    "american": "+115"
                   }
                 },
                 "team": {
@@ -1357,7 +1357,7 @@
                 }
               },
               "drawOdds": {
-                "moneyLine": 250.0
+                "moneyLine": 255.0
               },
               "links": [
                 {
@@ -1562,8 +1562,8 @@
               "description": "Manchester United vs Nottingham Forest",
               "maxPrice": 7662.0,
               "startingPrice": 127.0,
-              "numberAvailable": 5906,
-              "totalPostings": 2125,
+              "numberAvailable": 5930,
+              "totalPostings": 2131,
               "links": [
                 {
                   "rel": [
@@ -2125,8 +2125,8 @@
                   "shortDisplayName": "Sunderland"
                 },
                 "odds": {
-                  "summary": "OFF",
-                  "value": 0.0,
+                  "summary": "15/4",
+                  "value": 4.75,
                   "handicap": 0.0
                 }
               },
@@ -2139,14 +2139,14 @@
                   "shortDisplayName": "Man Utd"
                 },
                 "odds": {
-                  "summary": "OFF",
-                  "value": 0.0,
+                  "summary": "7/10",
+                  "value": 1.7,
                   "handicap": 0.0
                 }
               },
               "drawOdds": {
-                "summary": "OFF",
-                "value": 0.0,
+                "summary": "27/10",
+                "value": 3.7,
                 "handicap": 0.0
               },
               "links": [
@@ -2158,7 +2158,7 @@
                     "bets",
                     "bet-365"
                   ],
-                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=206330113-715784330~OFF",
+                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=206330113-715784330~7/10",
                   "text": "Home Bet",
                   "shortText": "Home Bet",
                   "isExternal": true,
@@ -2172,7 +2172,7 @@
                     "bets",
                     "bet-365"
                   ],
-                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=206330113-715784335~OFF",
+                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=206330113-715784335~15/4",
                   "text": "Away Bet",
                   "shortText": "Away Bet",
                   "isExternal": true,
@@ -2186,7 +2186,7 @@
                     "bets",
                     "bet-365"
                   ],
-                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=206330113-715784334~OFF",
+                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=206330113-715784334~27/10",
                   "text": "Draw Bet",
                   "shortText": "Draw Bet",
                   "isExternal": true,
@@ -2203,8 +2203,8 @@
               "description": "Manchester United vs Sunderland",
               "maxPrice": 7662.0,
               "startingPrice": 129.0,
-              "numberAvailable": 6997,
-              "totalPostings": 2578,
+              "numberAvailable": 7130,
+              "totalPostings": 2622,
               "links": [
                 {
                   "rel": [
@@ -3399,8 +3399,8 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 8513.0,
               "startingPrice": 119.0,
-              "numberAvailable": 5637,
-              "totalPostings": 1991,
+              "numberAvailable": 5652,
+              "totalPostings": 2002,
               "links": [
                 {
                   "rel": [
@@ -4429,8 +4429,8 @@
               "description": "Aston Villa vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 186.0,
-              "numberAvailable": 1503,
-              "totalPostings": 370,
+              "numberAvailable": 1506,
+              "totalPostings": 372,
               "links": [
                 {
                   "rel": [
