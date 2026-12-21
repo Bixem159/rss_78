@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-21T11:22:19.942388+00:00",
+  "updatedAt": "2026-12-21T20:35:26.620407+00:00",
   "events": [
     {
       "id": "401879195",
@@ -342,7 +342,7 @@
                 "favorite": false,
                 "underdog": true,
                 "moneyLine": 220,
-                "spreadOdds": -150.0,
+                "spreadOdds": -145.0,
                 "open": {
                   "favorite": false,
                   "pointSpread": {
@@ -372,12 +372,12 @@
                     "american": "+0.5"
                   },
                   "spread": {
-                    "value": 1.66,
-                    "displayValue": "4/6",
-                    "alternateDisplayValue": "-150",
-                    "decimal": 1.66,
-                    "fraction": "4/6",
-                    "american": "-150"
+                    "value": 1.68,
+                    "displayValue": "20/29",
+                    "alternateDisplayValue": "-145",
+                    "decimal": 1.68,
+                    "fraction": "20/29",
+                    "american": "-145"
                   },
                   "moneyLine": {
                     "value": 3.2,
@@ -400,7 +400,7 @@
                 "favorite": true,
                 "underdog": false,
                 "moneyLine": 110,
-                "spreadOdds": 105.0,
+                "spreadOdds": 100.0,
                 "open": {
                   "favorite": true,
                   "pointSpread": {
@@ -430,12 +430,12 @@
                     "american": "-0.5"
                   },
                   "spread": {
-                    "value": 2.05,
-                    "displayValue": "21/20",
-                    "alternateDisplayValue": "+105",
-                    "decimal": 2.05,
-                    "fraction": "21/20",
-                    "american": "+105"
+                    "value": 2.0,
+                    "displayValue": "1/1",
+                    "alternateDisplayValue": "+100",
+                    "decimal": 2.0,
+                    "fraction": "1/1",
+                    "american": "+100"
                   },
                   "moneyLine": {
                     "value": 2.1,
@@ -660,8 +660,8 @@
               "description": "Manchester United vs Nottingham Forest",
               "maxPrice": 7662.0,
               "startingPrice": 137.0,
-              "numberAvailable": 5931,
-              "totalPostings": 2135,
+              "numberAvailable": 5905,
+              "totalPostings": 2122,
               "links": [
                 {
                   "rel": [
@@ -1214,14 +1214,14 @@
                 "name": "DraftKings",
                 "priority": 1
               },
-              "details": "MAN -150",
+              "details": "MAN -165",
               "overUnder": 2.5,
               "spread": -0.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
-                "moneyLine": 370,
-                "spreadOdds": 110.0,
+                "moneyLine": 400,
+                "spreadOdds": 120.0,
                 "open": {
                   "favorite": false,
                   "pointSpread": {
@@ -1251,20 +1251,20 @@
                     "american": "+0.5"
                   },
                   "spread": {
-                    "value": 2.1,
-                    "displayValue": "11/10",
-                    "alternateDisplayValue": "+110",
-                    "decimal": 2.1,
-                    "fraction": "11/10",
-                    "american": "+110"
+                    "value": 2.2,
+                    "displayValue": "6/5",
+                    "alternateDisplayValue": "+120",
+                    "decimal": 2.2,
+                    "fraction": "6/5",
+                    "american": "+120"
                   },
                   "moneyLine": {
-                    "value": 4.7,
-                    "displayValue": "37/10",
-                    "alternateDisplayValue": "+370",
-                    "decimal": 4.7,
-                    "fraction": "37/10",
-                    "american": "+370"
+                    "value": 5.0,
+                    "displayValue": "4/1",
+                    "alternateDisplayValue": "+400",
+                    "decimal": 5.0,
+                    "fraction": "4/1",
+                    "american": "+400"
                   }
                 },
                 "team": {
@@ -1278,8 +1278,8 @@
               "homeTeamOdds": {
                 "favorite": true,
                 "underdog": false,
-                "moneyLine": -150,
-                "spreadOdds": -165.0,
+                "moneyLine": -165,
+                "spreadOdds": -185.0,
                 "open": {
                   "favorite": true,
                   "pointSpread": {
@@ -1309,20 +1309,20 @@
                     "american": "-0.5"
                   },
                   "spread": {
+                    "value": 1.54,
+                    "displayValue": "20/37",
+                    "alternateDisplayValue": "-185",
+                    "decimal": 1.54,
+                    "fraction": "20/37",
+                    "american": "-185"
+                  },
+                  "moneyLine": {
                     "value": 1.6,
                     "displayValue": "20/33",
                     "alternateDisplayValue": "-165",
                     "decimal": 1.6,
                     "fraction": "20/33",
                     "american": "-165"
-                  },
-                  "moneyLine": {
-                    "value": 1.66,
-                    "displayValue": "4/6",
-                    "alternateDisplayValue": "-150",
-                    "decimal": 1.66,
-                    "fraction": "4/6",
-                    "american": "-150"
                   }
                 },
                 "team": {
@@ -1334,7 +1334,7 @@
                 }
               },
               "drawOdds": {
-                "moneyLine": 290.0
+                "moneyLine": 300.0
               },
               "links": [
                 {
@@ -1535,12 +1535,12 @@
           "tickets": [
             {
               "id": "7188741",
-              "summary": "Tickets as low as $129",
+              "summary": "Tickets as low as $123",
               "description": "Manchester United vs Sunderland",
               "maxPrice": 7662.0,
-              "startingPrice": 129.0,
-              "numberAvailable": 7117,
-              "totalPostings": 2616,
+              "startingPrice": 123.0,
+              "numberAvailable": 7123,
+              "totalPostings": 2620,
               "links": [
                 {
                   "rel": [
@@ -2180,7 +2180,7 @@
               "description": "Brighton and Hove Albion vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 289.0,
-              "numberAvailable": 329,
+              "numberAvailable": 330,
               "totalPostings": 106,
               "links": [
                 {
@@ -2735,8 +2735,8 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 8513.0,
               "startingPrice": 119.0,
-              "numberAvailable": 5653,
-              "totalPostings": 2001,
+              "numberAvailable": 5639,
+              "totalPostings": 1998,
               "links": [
                 {
                   "rel": [
@@ -3765,8 +3765,8 @@
               "description": "Aston Villa vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 186.0,
-              "numberAvailable": 1488,
-              "totalPostings": 368,
+              "numberAvailable": 1503,
+              "totalPostings": 371,
               "links": [
                 {
                   "rel": [
@@ -5230,10 +5230,10 @@
               "id": "7188811",
               "summary": "Tickets as low as $247",
               "description": "Manchester United vs Liverpool",
-              "maxPrice": 16620.0,
+              "maxPrice": 16641.0,
               "startingPrice": 247.0,
-              "numberAvailable": 5917,
-              "totalPostings": 2161,
+              "numberAvailable": 5914,
+              "totalPostings": 2159,
               "links": [
                 {
                   "rel": [
@@ -7434,8 +7434,8 @@
               "description": "Manchester United vs Brighton and Hove Albion (Matchweek 25, Feb 9-11)",
               "maxPrice": 17371.0,
               "startingPrice": 128.0,
-              "numberAvailable": 6646,
-              "totalPostings": 2308,
+              "numberAvailable": 6638,
+              "totalPostings": 2306,
               "links": [
                 {
                   "rel": [
