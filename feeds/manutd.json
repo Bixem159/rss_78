@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-22T02:56:53.136742+00:00",
+  "updatedAt": "2026-12-22T10:54:49.226263+00:00",
   "events": [
     {
       "id": "401879195",
@@ -660,8 +660,8 @@
               "description": "Manchester United vs Nottingham Forest",
               "maxPrice": 7662.0,
               "startingPrice": 137.0,
-              "numberAvailable": 5901,
-              "totalPostings": 2119,
+              "numberAvailable": 5909,
+              "totalPostings": 2122,
               "links": [
                 {
                   "rel": [
@@ -1539,8 +1539,8 @@
               "description": "Manchester United vs Sunderland",
               "maxPrice": 7662.0,
               "startingPrice": 123.0,
-              "numberAvailable": 7127,
-              "totalPostings": 2619,
+              "numberAvailable": 7114,
+              "totalPostings": 2607,
               "links": [
                 {
                   "rel": [
@@ -2735,8 +2735,8 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 8513.0,
               "startingPrice": 119.0,
-              "numberAvailable": 5637,
-              "totalPostings": 1998,
+              "numberAvailable": 5598,
+              "totalPostings": 1991,
               "links": [
                 {
                   "rel": [
@@ -3809,8 +3809,8 @@
               "description": "Aston Villa vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 186.0,
-              "numberAvailable": 1506,
-              "totalPostings": 372,
+              "numberAvailable": 1509,
+              "totalPostings": 374,
               "links": [
                 {
                   "rel": [
@@ -4697,10 +4697,10 @@
               "id": "7505345",
               "summary": "Tickets as low as $220",
               "description": "Champions League - Manchester United vs Bayern Munich",
-              "maxPrice": 18425.0,
+              "maxPrice": 18402.0,
               "startingPrice": 220.0,
-              "numberAvailable": 5464,
-              "totalPostings": 1994,
+              "numberAvailable": 5457,
+              "totalPostings": 1989,
               "links": [
                 {
                   "rel": [
