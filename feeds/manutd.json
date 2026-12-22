@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-21T20:35:26.620407+00:00",
+  "updatedAt": "2026-12-22T02:56:53.136742+00:00",
   "events": [
     {
       "id": "401879195",
@@ -660,8 +660,8 @@
               "description": "Manchester United vs Nottingham Forest",
               "maxPrice": 7662.0,
               "startingPrice": 137.0,
-              "numberAvailable": 5905,
-              "totalPostings": 2122,
+              "numberAvailable": 5901,
+              "totalPostings": 2119,
               "links": [
                 {
                   "rel": [
@@ -1539,8 +1539,8 @@
               "description": "Manchester United vs Sunderland",
               "maxPrice": 7662.0,
               "startingPrice": 123.0,
-              "numberAvailable": 7123,
-              "totalPostings": 2620,
+              "numberAvailable": 7127,
+              "totalPostings": 2619,
               "links": [
                 {
                   "rel": [
@@ -2180,8 +2180,8 @@
               "description": "Brighton and Hove Albion vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 289.0,
-              "numberAvailable": 330,
-              "totalPostings": 106,
+              "numberAvailable": 327,
+              "totalPostings": 105,
               "links": [
                 {
                   "rel": [
@@ -2735,7 +2735,7 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 8513.0,
               "startingPrice": 119.0,
-              "numberAvailable": 5639,
+              "numberAvailable": 5637,
               "totalPostings": 1998,
               "links": [
                 {
@@ -3244,7 +3244,25 @@
             }
           ],
           "notes": [],
-          "broadcasts": [],
+          "broadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "ESPN+",
+                "logo": "https://a.espncdn.com/guid/322a7e47-3cdb-3b5c-ab1b-678e1f2c27e5/logos/default.png",
+                "darkLogo": "https://a.espncdn.com/guid/322a7e47-3cdb-3b5c-ab1b-678e1f2c27e5/logos/default-dark.png"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
           "status": {
             "clock": 0.0,
             "addedClock": 0.0,
@@ -3313,6 +3331,32 @@
           "href": "https://www.espn.com/soccer/video/_/gameId/401938986",
           "text": "Videos",
           "shortText": "Videos",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "watchespn",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/watch/?gameId=401938986&sourceLang=en",
+          "text": "WatchESPN",
+          "shortText": "WatchESPN",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "watchespn",
+            "app",
+            "event"
+          ],
+          "href": "watchespn://showEvent?gameId=401938986&sourceLang=en",
+          "text": "WatchESPN",
+          "shortText": "WatchESPN",
           "isExternal": false,
           "isPremium": false
         },
@@ -3765,8 +3809,8 @@
               "description": "Aston Villa vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 186.0,
-              "numberAvailable": 1503,
-              "totalPostings": 371,
+              "numberAvailable": 1506,
+              "totalPostings": 372,
               "links": [
                 {
                   "rel": [
@@ -4653,10 +4697,10 @@
               "id": "7505345",
               "summary": "Tickets as low as $220",
               "description": "Champions League - Manchester United vs Bayern Munich",
-              "maxPrice": 18415.0,
+              "maxPrice": 18425.0,
               "startingPrice": 220.0,
-              "numberAvailable": 5459,
-              "totalPostings": 1991,
+              "numberAvailable": 5464,
+              "totalPostings": 1994,
               "links": [
                 {
                   "rel": [
