@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-23T16:56:41.569568+00:00",
+  "updatedAt": "2026-12-23T22:24:57.669607+00:00",
   "events": [
     {
       "id": "401879195",
@@ -335,14 +335,14 @@
                 "name": "DraftKings",
                 "priority": 1
               },
-              "details": "MAN +110",
+              "details": "MAN +100",
               "overUnder": 2.5,
               "spread": -0.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
-                "moneyLine": 225,
-                "spreadOdds": -140.0,
+                "moneyLine": 235,
+                "spreadOdds": -135.0,
                 "open": {
                   "favorite": false,
                   "pointSpread": {
@@ -372,20 +372,20 @@
                     "american": "+0.5"
                   },
                   "spread": {
-                    "value": 1.71,
-                    "displayValue": "5/7",
-                    "alternateDisplayValue": "-140",
-                    "decimal": 1.71,
-                    "fraction": "5/7",
-                    "american": "-140"
+                    "value": 1.74,
+                    "displayValue": "20/27",
+                    "alternateDisplayValue": "-135",
+                    "decimal": 1.74,
+                    "fraction": "20/27",
+                    "american": "-135"
                   },
                   "moneyLine": {
-                    "value": 3.25,
-                    "displayValue": "9/4",
-                    "alternateDisplayValue": "+225",
-                    "decimal": 3.25,
-                    "fraction": "9/4",
-                    "american": "+225"
+                    "value": 3.35,
+                    "displayValue": "47/20",
+                    "alternateDisplayValue": "+235",
+                    "decimal": 3.35,
+                    "fraction": "47/20",
+                    "american": "+235"
                   }
                 },
                 "team": {
@@ -399,8 +399,8 @@
               "homeTeamOdds": {
                 "favorite": true,
                 "underdog": false,
-                "moneyLine": 110,
-                "spreadOdds": -105.0,
+                "moneyLine": 100,
+                "spreadOdds": -110.0,
                 "open": {
                   "favorite": true,
                   "pointSpread": {
@@ -430,20 +430,20 @@
                     "american": "-0.5"
                   },
                   "spread": {
-                    "value": 1.95,
-                    "displayValue": "20/21",
-                    "alternateDisplayValue": "-105",
-                    "decimal": 1.95,
-                    "fraction": "20/21",
-                    "american": "-105"
+                    "value": 1.9,
+                    "displayValue": "10/11",
+                    "alternateDisplayValue": "-110",
+                    "decimal": 1.9,
+                    "fraction": "10/11",
+                    "american": "-110"
                   },
                   "moneyLine": {
-                    "value": 2.1,
-                    "displayValue": "11/10",
-                    "alternateDisplayValue": "+110",
-                    "decimal": 2.1,
-                    "fraction": "11/10",
-                    "american": "+110"
+                    "value": 2.0,
+                    "displayValue": "1/1",
+                    "alternateDisplayValue": "+100",
+                    "decimal": 2.0,
+                    "fraction": "1/1",
+                    "american": "+100"
                   }
                 },
                 "team": {
@@ -455,7 +455,7 @@
                 }
               },
               "drawOdds": {
-                "moneyLine": 275.0
+                "moneyLine": 280.0
               },
               "links": [
                 {
@@ -683,8 +683,8 @@
               "description": "Manchester United vs Nottingham Forest",
               "maxPrice": 7662.0,
               "startingPrice": 127.0,
-              "numberAvailable": 5526,
-              "totalPostings": 1959,
+              "numberAvailable": 5504,
+              "totalPostings": 1951,
               "links": [
                 {
                   "rel": [
@@ -1558,11 +1558,11 @@
           "tickets": [
             {
               "id": "7188741",
-              "summary": "Tickets as low as $119",
+              "summary": "Tickets as low as $118",
               "description": "Manchester United vs Sunderland",
               "maxPrice": 7662.0,
-              "startingPrice": 119.0,
-              "numberAvailable": 6996,
+              "startingPrice": 118.0,
+              "numberAvailable": 6999,
               "totalPostings": 2573,
               "links": [
                 {
@@ -2199,12 +2199,12 @@
           "tickets": [
             {
               "id": "7188751",
-              "summary": "Tickets as low as $289",
+              "summary": "Tickets as low as $236",
               "description": "Brighton and Hove Albion vs Manchester United",
               "maxPrice": 5432.0,
-              "startingPrice": 289.0,
-              "numberAvailable": 331,
-              "totalPostings": 106,
+              "startingPrice": 236.0,
+              "numberAvailable": 335,
+              "totalPostings": 107,
               "links": [
                 {
                   "rel": [
@@ -4072,8 +4072,8 @@
               "description": "Aston Villa vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 212.0,
-              "numberAvailable": 1500,
-              "totalPostings": 355,
+              "numberAvailable": 1504,
+              "totalPostings": 356,
               "links": [
                 {
                   "rel": [
@@ -6105,8 +6105,8 @@
               "description": "Champions League - Villarreal CF vs Manchester United",
               "maxPrice": 5238.0,
               "startingPrice": 422.0,
-              "numberAvailable": 66,
-              "totalPostings": 25,
+              "numberAvailable": 88,
+              "totalPostings": 34,
               "links": [
                 {
                   "rel": [
