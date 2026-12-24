@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-24T12:56:57.260408+00:00",
+  "updatedAt": "2026-12-24T19:43:20.441441+00:00",
   "events": [
     {
       "id": "401879195",
@@ -335,14 +335,14 @@
                 "name": "DraftKings",
                 "priority": 1
               },
-              "details": "MAN +100",
+              "details": "MAN +105",
               "overUnder": 2.5,
               "spread": -0.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
-                "moneyLine": 245,
-                "spreadOdds": -135.0,
+                "moneyLine": 250,
+                "spreadOdds": -130.0,
                 "open": {
                   "favorite": false,
                   "pointSpread": {
@@ -372,20 +372,20 @@
                     "american": "+0.5"
                   },
                   "spread": {
-                    "value": 1.74,
-                    "displayValue": "20/27",
-                    "alternateDisplayValue": "-135",
-                    "decimal": 1.74,
-                    "fraction": "20/27",
-                    "american": "-135"
+                    "value": 1.76,
+                    "displayValue": "10/13",
+                    "alternateDisplayValue": "-130",
+                    "decimal": 1.76,
+                    "fraction": "10/13",
+                    "american": "-130"
                   },
                   "moneyLine": {
-                    "value": 3.45,
-                    "displayValue": "49/20",
-                    "alternateDisplayValue": "+245",
-                    "decimal": 3.45,
-                    "fraction": "49/20",
-                    "american": "+245"
+                    "value": 3.5,
+                    "displayValue": "5/2",
+                    "alternateDisplayValue": "+250",
+                    "decimal": 3.5,
+                    "fraction": "5/2",
+                    "american": "+250"
                   }
                 },
                 "team": {
@@ -399,8 +399,8 @@
               "homeTeamOdds": {
                 "favorite": true,
                 "underdog": false,
-                "moneyLine": 100,
-                "spreadOdds": -110.0,
+                "moneyLine": 105,
+                "spreadOdds": -105.0,
                 "open": {
                   "favorite": true,
                   "pointSpread": {
@@ -430,20 +430,20 @@
                     "american": "-0.5"
                   },
                   "spread": {
-                    "value": 1.9,
-                    "displayValue": "10/11",
-                    "alternateDisplayValue": "-110",
-                    "decimal": 1.9,
-                    "fraction": "10/11",
-                    "american": "-110"
+                    "value": 1.95,
+                    "displayValue": "20/21",
+                    "alternateDisplayValue": "-105",
+                    "decimal": 1.95,
+                    "fraction": "20/21",
+                    "american": "-105"
                   },
                   "moneyLine": {
-                    "value": 2.0,
-                    "displayValue": "1/1",
-                    "alternateDisplayValue": "+100",
-                    "decimal": 2.0,
-                    "fraction": "1/1",
-                    "american": "+100"
+                    "value": 2.05,
+                    "displayValue": "21/20",
+                    "alternateDisplayValue": "+105",
+                    "decimal": 2.05,
+                    "fraction": "21/20",
+                    "american": "+105"
                   }
                 },
                 "team": {
@@ -455,7 +455,7 @@
                 }
               },
               "drawOdds": {
-                "moneyLine": 270.0
+                "moneyLine": 275.0
               },
               "links": [
                 {
@@ -679,12 +679,12 @@
           "tickets": [
             {
               "id": "7188721",
-              "summary": "Tickets as low as $145",
+              "summary": "Tickets as low as $150",
               "description": "Manchester United vs Nottingham Forest",
               "maxPrice": 7662.0,
-              "startingPrice": 145.0,
-              "numberAvailable": 5379,
-              "totalPostings": 1892,
+              "startingPrice": 150.0,
+              "numberAvailable": 5245,
+              "totalPostings": 1847,
               "links": [
                 {
                   "rel": [
@@ -1562,8 +1562,8 @@
               "description": "Manchester United vs Sunderland",
               "maxPrice": 7662.0,
               "startingPrice": 118.0,
-              "numberAvailable": 6609,
-              "totalPostings": 2414,
+              "numberAvailable": 5344,
+              "totalPostings": 1900,
               "links": [
                 {
                   "rel": [
@@ -2758,7 +2758,7 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 8513.0,
               "startingPrice": 119.0,
-              "numberAvailable": 5500,
+              "numberAvailable": 5494,
               "totalPostings": 1943,
               "links": [
                 {
@@ -4072,8 +4072,8 @@
               "description": "Aston Villa vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 212.0,
-              "numberAvailable": 1511,
-              "totalPostings": 360,
+              "numberAvailable": 1510,
+              "totalPostings": 359,
               "links": [
                 {
                   "rel": [
@@ -4962,8 +4962,8 @@
               "description": "Champions League - Manchester United vs Bayern Munich",
               "maxPrice": 18414.0,
               "startingPrice": 220.0,
-              "numberAvailable": 4214,
-              "totalPostings": 1437,
+              "numberAvailable": 4210,
+              "totalPostings": 1435,
               "links": [
                 {
                   "rel": [
@@ -9377,8 +9377,8 @@
               "description": "Sunderland vs Manchester United (Matchweek 28, Mar 2-4)",
               "maxPrice": 5432.0,
               "startingPrice": 120.0,
-              "numberAvailable": 452,
-              "totalPostings": 143,
+              "numberAvailable": 453,
+              "totalPostings": 144,
               "links": [
                 {
                   "rel": [
