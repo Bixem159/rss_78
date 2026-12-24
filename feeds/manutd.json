@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-23T22:24:57.669607+00:00",
+  "updatedAt": "2026-12-24T04:05:24.927328+00:00",
   "events": [
     {
       "id": "401879195",
@@ -341,7 +341,7 @@
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
-                "moneyLine": 235,
+                "moneyLine": 245,
                 "spreadOdds": -135.0,
                 "open": {
                   "favorite": false,
@@ -380,12 +380,12 @@
                     "american": "-135"
                   },
                   "moneyLine": {
-                    "value": 3.35,
-                    "displayValue": "47/20",
-                    "alternateDisplayValue": "+235",
-                    "decimal": 3.35,
-                    "fraction": "47/20",
-                    "american": "+235"
+                    "value": 3.45,
+                    "displayValue": "49/20",
+                    "alternateDisplayValue": "+245",
+                    "decimal": 3.45,
+                    "fraction": "49/20",
+                    "american": "+245"
                   }
                 },
                 "team": {
@@ -455,7 +455,7 @@
                 }
               },
               "drawOdds": {
-                "moneyLine": 280.0
+                "moneyLine": 270.0
               },
               "links": [
                 {
@@ -602,8 +602,8 @@
                 }
               },
               "drawOdds": {
-                "summary": "11/4",
-                "value": 3.75,
+                "summary": "14/5",
+                "value": 3.8,
                 "handicap": 0.0
               },
               "links": [
@@ -643,7 +643,7 @@
                     "bets",
                     "bet-365"
                   ],
-                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=205121604-536941000~11/4",
+                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=205121604-536941000~14/5",
                   "text": "Draw Bet",
                   "shortText": "Draw Bet",
                   "isExternal": true,
@@ -683,8 +683,8 @@
               "description": "Manchester United vs Nottingham Forest",
               "maxPrice": 7662.0,
               "startingPrice": 127.0,
-              "numberAvailable": 5504,
-              "totalPostings": 1951,
+              "numberAvailable": 5472,
+              "totalPostings": 1933,
               "links": [
                 {
                   "rel": [
@@ -1562,8 +1562,8 @@
               "description": "Manchester United vs Sunderland",
               "maxPrice": 7662.0,
               "startingPrice": 118.0,
-              "numberAvailable": 6999,
-              "totalPostings": 2573,
+              "numberAvailable": 6988,
+              "totalPostings": 2571,
               "links": [
                 {
                   "rel": [
@@ -2758,8 +2758,8 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 8513.0,
               "startingPrice": 119.0,
-              "numberAvailable": 5502,
-              "totalPostings": 1944,
+              "numberAvailable": 5503,
+              "totalPostings": 1945,
               "links": [
                 {
                   "rel": [
@@ -4072,8 +4072,8 @@
               "description": "Aston Villa vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 212.0,
-              "numberAvailable": 1504,
-              "totalPostings": 356,
+              "numberAvailable": 1514,
+              "totalPostings": 361,
               "links": [
                 {
                   "rel": [
@@ -5535,12 +5535,12 @@
           "tickets": [
             {
               "id": "7188811",
-              "summary": "Tickets as low as $233",
+              "summary": "Tickets as low as $247",
               "description": "Manchester United vs Liverpool",
               "maxPrice": 15321.0,
-              "startingPrice": 233.0,
-              "numberAvailable": 5286,
-              "totalPostings": 1862,
+              "startingPrice": 247.0,
+              "numberAvailable": 5354,
+              "totalPostings": 1897,
               "links": [
                 {
                   "rel": [
@@ -6658,10 +6658,10 @@
               "id": "7188821",
               "summary": "Tickets as low as $532",
               "description": "Brentford vs Manchester United",
-              "maxPrice": 7421.0,
+              "maxPrice": 8713.0,
               "startingPrice": 532.0,
-              "numberAvailable": 234,
-              "totalPostings": 81,
+              "numberAvailable": 308,
+              "totalPostings": 110,
               "links": [
                 {
                   "rel": [
