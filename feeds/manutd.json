@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-25T03:51:24.195090+00:00",
+  "updatedAt": "2026-12-25T11:14:27.074643+00:00",
   "events": [
     {
       "id": "401879195",
@@ -341,7 +341,7 @@
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
-                "moneyLine": 250,
+                "moneyLine": 240,
                 "spreadOdds": -135.0,
                 "open": {
                   "favorite": false,
@@ -380,12 +380,12 @@
                     "american": "-135"
                   },
                   "moneyLine": {
-                    "value": 3.5,
-                    "displayValue": "5/2",
-                    "alternateDisplayValue": "+250",
-                    "decimal": 3.5,
-                    "fraction": "5/2",
-                    "american": "+250"
+                    "value": 3.4,
+                    "displayValue": "12/5",
+                    "alternateDisplayValue": "+240",
+                    "decimal": 3.4,
+                    "fraction": "12/5",
+                    "american": "+240"
                   }
                 },
                 "team": {
@@ -683,8 +683,8 @@
               "description": "Manchester United vs Nottingham Forest",
               "maxPrice": 7662.0,
               "startingPrice": 158.0,
-              "numberAvailable": 5099,
-              "totalPostings": 1773,
+              "numberAvailable": 5044,
+              "totalPostings": 1758,
               "links": [
                 {
                   "rel": [
@@ -1562,8 +1562,8 @@
               "description": "Manchester United vs Sunderland",
               "maxPrice": 7662.0,
               "startingPrice": 123.0,
-              "numberAvailable": 5325,
-              "totalPostings": 1892,
+              "numberAvailable": 5305,
+              "totalPostings": 1883,
               "links": [
                 {
                   "rel": [
@@ -2758,8 +2758,8 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 8513.0,
               "startingPrice": 117.0,
-              "numberAvailable": 5526,
-              "totalPostings": 1959,
+              "numberAvailable": 5516,
+              "totalPostings": 1952,
               "links": [
                 {
                   "rel": [
@@ -4073,7 +4073,7 @@
               "maxPrice": 5432.0,
               "startingPrice": 212.0,
               "numberAvailable": 1499,
-              "totalPostings": 356,
+              "totalPostings": 357,
               "links": [
                 {
                   "rel": [
@@ -4960,10 +4960,10 @@
               "id": "7505345",
               "summary": "Tickets as low as $220",
               "description": "Champions League - Manchester United vs Bayern Munich",
-              "maxPrice": 18414.0,
+              "maxPrice": 18436.0,
               "startingPrice": 220.0,
-              "numberAvailable": 4214,
-              "totalPostings": 1437,
+              "numberAvailable": 4209,
+              "totalPostings": 1434,
               "links": [
                 {
                   "rel": [
@@ -6660,7 +6660,7 @@
               "description": "Brentford vs Manchester United",
               "maxPrice": 8713.0,
               "startingPrice": 532.0,
-              "numberAvailable": 308,
+              "numberAvailable": 309,
               "totalPostings": 110,
               "links": [
                 {
@@ -7215,8 +7215,8 @@
               "description": "Manchester United vs Chelsea (Matchweek 24, Feb 5-8)",
               "maxPrice": 17355.0,
               "startingPrice": 183.0,
-              "numberAvailable": 5046,
-              "totalPostings": 1735,
+              "numberAvailable": 5060,
+              "totalPostings": 1736,
               "links": [
                 {
                   "rel": [
