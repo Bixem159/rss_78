@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-25T18:04:31.023211+00:00",
+  "updatedAt": "2026-12-25T23:37:50.065682+00:00",
   "events": [
     {
       "id": "401879195",
@@ -683,8 +683,8 @@
               "description": "Manchester United vs Nottingham Forest",
               "maxPrice": 7662.0,
               "startingPrice": 182.0,
-              "numberAvailable": 3558,
-              "totalPostings": 1180,
+              "numberAvailable": 3492,
+              "totalPostings": 1148,
               "links": [
                 {
                   "rel": [
@@ -1562,8 +1562,8 @@
               "description": "Manchester United vs Sunderland",
               "maxPrice": 7662.0,
               "startingPrice": 123.0,
-              "numberAvailable": 5296,
-              "totalPostings": 1880,
+              "numberAvailable": 5290,
+              "totalPostings": 1881,
               "links": [
                 {
                   "rel": [
@@ -2199,10 +2199,10 @@
           "tickets": [
             {
               "id": "7188751",
-              "summary": "Tickets as low as $236",
+              "summary": "Tickets as low as $152",
               "description": "Brighton and Hove Albion vs Manchester United",
               "maxPrice": 5432.0,
-              "startingPrice": 236.0,
+              "startingPrice": 152.0,
               "numberAvailable": 333,
               "totalPostings": 107,
               "links": [
@@ -4072,8 +4072,8 @@
               "description": "Aston Villa vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 212.0,
-              "numberAvailable": 1501,
-              "totalPostings": 358,
+              "numberAvailable": 1507,
+              "totalPostings": 360,
               "links": [
                 {
                   "rel": [
@@ -4962,8 +4962,8 @@
               "description": "Champions League - Manchester United vs Bayern Munich",
               "maxPrice": 18436.0,
               "startingPrice": 220.0,
-              "numberAvailable": 4200,
-              "totalPostings": 1433,
+              "numberAvailable": 4215,
+              "totalPostings": 1440,
               "links": [
                 {
                   "rel": [
@@ -6105,8 +6105,8 @@
               "description": "Champions League - Villarreal CF vs Manchester United",
               "maxPrice": 5238.0,
               "startingPrice": 275.0,
-              "numberAvailable": 102,
-              "totalPostings": 41,
+              "numberAvailable": 108,
+              "totalPostings": 44,
               "links": [
                 {
                   "rel": [
