@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-25T11:14:27.074643+00:00",
+  "updatedAt": "2026-12-25T18:04:31.023211+00:00",
   "events": [
     {
       "id": "401879195",
@@ -679,12 +679,12 @@
           "tickets": [
             {
               "id": "7188721",
-              "summary": "Tickets as low as $158",
+              "summary": "Tickets as low as $182",
               "description": "Manchester United vs Nottingham Forest",
               "maxPrice": 7662.0,
-              "startingPrice": 158.0,
-              "numberAvailable": 5044,
-              "totalPostings": 1758,
+              "startingPrice": 182.0,
+              "numberAvailable": 3558,
+              "totalPostings": 1180,
               "links": [
                 {
                   "rel": [
@@ -1562,8 +1562,8 @@
               "description": "Manchester United vs Sunderland",
               "maxPrice": 7662.0,
               "startingPrice": 123.0,
-              "numberAvailable": 5305,
-              "totalPostings": 1883,
+              "numberAvailable": 5296,
+              "totalPostings": 1880,
               "links": [
                 {
                   "rel": [
@@ -2203,7 +2203,7 @@
               "description": "Brighton and Hove Albion vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 236.0,
-              "numberAvailable": 335,
+              "numberAvailable": 333,
               "totalPostings": 107,
               "links": [
                 {
@@ -3281,7 +3281,7 @@
                 "favorite": false,
                 "underdog": true,
                 "moneyLine": 250,
-                "spreadOdds": -125.0,
+                "spreadOdds": -120.0,
                 "open": {
                   "favorite": false,
                   "pointSpread": {
@@ -3311,12 +3311,12 @@
                     "american": "+0.5"
                   },
                   "spread": {
-                    "value": 1.8,
-                    "displayValue": "4/5",
-                    "alternateDisplayValue": "-125",
-                    "decimal": 1.8,
-                    "fraction": "4/5",
-                    "american": "-125"
+                    "value": 1.83,
+                    "displayValue": "5/6",
+                    "alternateDisplayValue": "-120",
+                    "decimal": 1.83,
+                    "fraction": "5/6",
+                    "american": "-120"
                   },
                   "moneyLine": {
                     "value": 3.5,
@@ -3394,7 +3394,7 @@
                 }
               },
               "drawOdds": {
-                "moneyLine": 285.0
+                "moneyLine": 295.0
               },
               "links": [
                 {
@@ -4072,8 +4072,8 @@
               "description": "Aston Villa vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 212.0,
-              "numberAvailable": 1499,
-              "totalPostings": 357,
+              "numberAvailable": 1501,
+              "totalPostings": 358,
               "links": [
                 {
                   "rel": [
@@ -4962,8 +4962,8 @@
               "description": "Champions League - Manchester United vs Bayern Munich",
               "maxPrice": 18436.0,
               "startingPrice": 220.0,
-              "numberAvailable": 4209,
-              "totalPostings": 1434,
+              "numberAvailable": 4200,
+              "totalPostings": 1433,
               "links": [
                 {
                   "rel": [
@@ -9377,8 +9377,8 @@
               "description": "Sunderland vs Manchester United (Matchweek 28, Mar 2-4)",
               "maxPrice": 5432.0,
               "startingPrice": 120.0,
-              "numberAvailable": 453,
-              "totalPostings": 144,
+              "numberAvailable": 450,
+              "totalPostings": 143,
               "links": [
                 {
                   "rel": [
