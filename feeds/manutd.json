@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-24T23:50:38.578167+00:00",
+  "updatedAt": "2026-12-25T03:51:24.195090+00:00",
   "events": [
     {
       "id": "401879195",
@@ -342,7 +342,7 @@
                 "favorite": false,
                 "underdog": true,
                 "moneyLine": 250,
-                "spreadOdds": -130.0,
+                "spreadOdds": -135.0,
                 "open": {
                   "favorite": false,
                   "pointSpread": {
@@ -372,12 +372,12 @@
                     "american": "+0.5"
                   },
                   "spread": {
-                    "value": 1.76,
-                    "displayValue": "10/13",
-                    "alternateDisplayValue": "-130",
-                    "decimal": 1.76,
-                    "fraction": "10/13",
-                    "american": "-130"
+                    "value": 1.74,
+                    "displayValue": "20/27",
+                    "alternateDisplayValue": "-135",
+                    "decimal": 1.74,
+                    "fraction": "20/27",
+                    "american": "-135"
                   },
                   "moneyLine": {
                     "value": 3.5,
@@ -683,8 +683,8 @@
               "description": "Manchester United vs Nottingham Forest",
               "maxPrice": 7662.0,
               "startingPrice": 158.0,
-              "numberAvailable": 5248,
-              "totalPostings": 1849,
+              "numberAvailable": 5099,
+              "totalPostings": 1773,
               "links": [
                 {
                   "rel": [
@@ -1562,8 +1562,8 @@
               "description": "Manchester United vs Sunderland",
               "maxPrice": 7662.0,
               "startingPrice": 123.0,
-              "numberAvailable": 5328,
-              "totalPostings": 1893,
+              "numberAvailable": 5325,
+              "totalPostings": 1892,
               "links": [
                 {
                   "rel": [
@@ -2758,8 +2758,8 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 8513.0,
               "startingPrice": 117.0,
-              "numberAvailable": 5522,
-              "totalPostings": 1957,
+              "numberAvailable": 5526,
+              "totalPostings": 1959,
               "links": [
                 {
                   "rel": [
@@ -4072,8 +4072,8 @@
               "description": "Aston Villa vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 212.0,
-              "numberAvailable": 1501,
-              "totalPostings": 357,
+              "numberAvailable": 1499,
+              "totalPostings": 356,
               "links": [
                 {
                   "rel": [
@@ -5539,8 +5539,8 @@
               "description": "Manchester United vs Liverpool",
               "maxPrice": 15321.0,
               "startingPrice": 247.0,
-              "numberAvailable": 5354,
-              "totalPostings": 1897,
+              "numberAvailable": 5359,
+              "totalPostings": 1898,
               "links": [
                 {
                   "rel": [
