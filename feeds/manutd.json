@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-25T23:37:50.065682+00:00",
+  "updatedAt": "2026-12-26T03:49:26.053062+00:00",
   "events": [
     {
       "id": "401879195",
@@ -683,8 +683,8 @@
               "description": "Manchester United vs Nottingham Forest",
               "maxPrice": 7662.0,
               "startingPrice": 182.0,
-              "numberAvailable": 3492,
-              "totalPostings": 1148,
+              "numberAvailable": 3513,
+              "totalPostings": 1159,
               "links": [
                 {
                   "rel": [
@@ -1562,8 +1562,8 @@
               "description": "Manchester United vs Sunderland",
               "maxPrice": 7662.0,
               "startingPrice": 123.0,
-              "numberAvailable": 5290,
-              "totalPostings": 1881,
+              "numberAvailable": 5279,
+              "totalPostings": 1873,
               "links": [
                 {
                   "rel": [
@@ -2758,8 +2758,8 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 8513.0,
               "startingPrice": 117.0,
-              "numberAvailable": 5516,
-              "totalPostings": 1952,
+              "numberAvailable": 5509,
+              "totalPostings": 1947,
               "links": [
                 {
                   "rel": [
@@ -4962,8 +4962,8 @@
               "description": "Champions League - Manchester United vs Bayern Munich",
               "maxPrice": 18436.0,
               "startingPrice": 220.0,
-              "numberAvailable": 4215,
-              "totalPostings": 1440,
+              "numberAvailable": 4207,
+              "totalPostings": 1438,
               "links": [
                 {
                   "rel": [
