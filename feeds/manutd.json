@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-27T07:57:52.401734+00:00",
+  "updatedAt": "2026-12-27T15:03:13.458944+00:00",
   "events": [
     {
       "id": "401879195",
@@ -335,13 +335,13 @@
                 "name": "DraftKings",
                 "priority": 1
               },
-              "details": "MAN +110",
+              "details": "MAN +105",
               "overUnder": 2.5,
               "spread": -0.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
-                "moneyLine": 235,
+                "moneyLine": 245,
                 "spreadOdds": -135.0,
                 "open": {
                   "favorite": false,
@@ -380,12 +380,12 @@
                     "american": "-135"
                   },
                   "moneyLine": {
-                    "value": 3.35,
-                    "displayValue": "47/20",
-                    "alternateDisplayValue": "+235",
-                    "decimal": 3.35,
-                    "fraction": "47/20",
-                    "american": "+235"
+                    "value": 3.45,
+                    "displayValue": "49/20",
+                    "alternateDisplayValue": "+245",
+                    "decimal": 3.45,
+                    "fraction": "49/20",
+                    "american": "+245"
                   }
                 },
                 "team": {
@@ -399,7 +399,7 @@
               "homeTeamOdds": {
                 "favorite": true,
                 "underdog": false,
-                "moneyLine": 110,
+                "moneyLine": 105,
                 "spreadOdds": -105.0,
                 "open": {
                   "favorite": true,
@@ -438,12 +438,12 @@
                     "american": "-105"
                   },
                   "moneyLine": {
-                    "value": 2.1,
-                    "displayValue": "11/10",
-                    "alternateDisplayValue": "+110",
-                    "decimal": 2.1,
-                    "fraction": "11/10",
-                    "american": "+110"
+                    "value": 2.05,
+                    "displayValue": "21/20",
+                    "alternateDisplayValue": "+105",
+                    "decimal": 2.05,
+                    "fraction": "21/20",
+                    "american": "+105"
                   }
                 },
                 "team": {
@@ -455,7 +455,7 @@
                 }
               },
               "drawOdds": {
-                "moneyLine": 270.0
+                "moneyLine": 265.0
               },
               "links": [
                 {
@@ -582,8 +582,8 @@
                   "shortDisplayName": "Nottm Forest"
                 },
                 "odds": {
-                  "summary": "12/5",
-                  "value": 3.4,
+                  "summary": "23/10",
+                  "value": 3.3,
                   "handicap": 0.0
                 }
               },
@@ -596,8 +596,8 @@
                   "shortDisplayName": "Man Utd"
                 },
                 "odds": {
-                  "summary": "1/1",
-                  "value": 2.0,
+                  "summary": "21/20",
+                  "value": 2.05,
                   "handicap": 0.0
                 }
               },
@@ -615,7 +615,7 @@
                     "bets",
                     "bet-365"
                   ],
-                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=205121604-536940998~1/1",
+                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=205121604-536940998~21/20",
                   "text": "Home Bet",
                   "shortText": "Home Bet",
                   "isExternal": true,
@@ -629,7 +629,7 @@
                     "bets",
                     "bet-365"
                   ],
-                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=205121604-536941001~12/5",
+                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=205121604-536941001~23/10",
                   "text": "Away Bet",
                   "shortText": "Away Bet",
                   "isExternal": true,
@@ -679,12 +679,12 @@
           "tickets": [
             {
               "id": "7188721",
-              "summary": "Tickets as low as $263",
+              "summary": "Tickets as low as $215",
               "description": "Manchester United vs Nottingham Forest",
-              "maxPrice": 1530.0,
-              "startingPrice": 263.0,
-              "numberAvailable": 297,
-              "totalPostings": 140,
+              "maxPrice": 604.0,
+              "startingPrice": 215.0,
+              "numberAvailable": 47,
+              "totalPostings": 20,
               "links": [
                 {
                   "rel": [
@@ -1237,14 +1237,14 @@
                 "name": "DraftKings",
                 "priority": 1
               },
-              "details": "MAN -165",
+              "details": "MAN -155",
               "overUnder": 2.5,
               "spread": -0.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
-                "moneyLine": 400,
-                "spreadOdds": 125.0,
+                "moneyLine": 390,
+                "spreadOdds": 120.0,
                 "open": {
                   "favorite": false,
                   "pointSpread": {
@@ -1274,20 +1274,20 @@
                     "american": "+0.5"
                   },
                   "spread": {
-                    "value": 2.25,
-                    "displayValue": "5/4",
-                    "alternateDisplayValue": "+125",
-                    "decimal": 2.25,
-                    "fraction": "5/4",
-                    "american": "+125"
+                    "value": 2.2,
+                    "displayValue": "6/5",
+                    "alternateDisplayValue": "+120",
+                    "decimal": 2.2,
+                    "fraction": "6/5",
+                    "american": "+120"
                   },
                   "moneyLine": {
-                    "value": 5.0,
-                    "displayValue": "4/1",
-                    "alternateDisplayValue": "+400",
-                    "decimal": 5.0,
-                    "fraction": "4/1",
-                    "american": "+400"
+                    "value": 4.9,
+                    "displayValue": "39/10",
+                    "alternateDisplayValue": "+390",
+                    "decimal": 4.9,
+                    "fraction": "39/10",
+                    "american": "+390"
                   }
                 },
                 "team": {
@@ -1301,8 +1301,8 @@
               "homeTeamOdds": {
                 "favorite": true,
                 "underdog": false,
-                "moneyLine": -165,
-                "spreadOdds": -180.0,
+                "moneyLine": -155,
+                "spreadOdds": -175.0,
                 "open": {
                   "favorite": true,
                   "pointSpread": {
@@ -1332,20 +1332,20 @@
                     "american": "-0.5"
                   },
                   "spread": {
-                    "value": 1.55,
-                    "displayValue": "5/9",
-                    "alternateDisplayValue": "-180",
-                    "decimal": 1.55,
-                    "fraction": "5/9",
-                    "american": "-180"
+                    "value": 1.57,
+                    "displayValue": "4/7",
+                    "alternateDisplayValue": "-175",
+                    "decimal": 1.57,
+                    "fraction": "4/7",
+                    "american": "-175"
                   },
                   "moneyLine": {
-                    "value": 1.6,
-                    "displayValue": "20/33",
-                    "alternateDisplayValue": "-165",
-                    "decimal": 1.6,
-                    "fraction": "20/33",
-                    "american": "-165"
+                    "value": 1.64,
+                    "displayValue": "20/31",
+                    "alternateDisplayValue": "-155",
+                    "decimal": 1.64,
+                    "fraction": "20/31",
+                    "american": "-155"
                   }
                 },
                 "team": {
@@ -1357,7 +1357,7 @@
                 }
               },
               "drawOdds": {
-                "moneyLine": 320.0
+                "moneyLine": 310.0
               },
               "links": [
                 {
@@ -1562,8 +1562,8 @@
               "description": "Manchester United vs Sunderland",
               "maxPrice": 7662.0,
               "startingPrice": 136.0,
-              "numberAvailable": 5110,
-              "totalPostings": 1814,
+              "numberAvailable": 5091,
+              "totalPostings": 1810,
               "links": [
                 {
                   "rel": [
@@ -2112,6 +2112,244 @@
           "odds": [
             {
               "provider": {
+                "id": "100",
+                "name": "DraftKings",
+                "priority": 1
+              },
+              "details": "BHA -165",
+              "overUnder": 3.5,
+              "spread": -0.5,
+              "awayTeamOdds": {
+                "favorite": false,
+                "underdog": true,
+                "moneyLine": 390,
+                "spreadOdds": 125.0,
+                "open": {
+                  "favorite": false,
+                  "pointSpread": {
+                    "alternateDisplayValue": "+0.5",
+                    "american": "+0.5"
+                  },
+                  "spread": {
+                    "value": 2.25,
+                    "displayValue": "5/4",
+                    "alternateDisplayValue": "+125",
+                    "decimal": 2.25,
+                    "fraction": "5/4",
+                    "american": "+125"
+                  },
+                  "moneyLine": {
+                    "value": 4.9,
+                    "displayValue": "39/10",
+                    "alternateDisplayValue": "+390",
+                    "decimal": 4.9,
+                    "fraction": "39/10",
+                    "american": "+390"
+                  }
+                },
+                "current": {
+                  "pointSpread": {
+                    "alternateDisplayValue": "+0.5",
+                    "american": "+0.5"
+                  },
+                  "spread": {
+                    "value": 2.25,
+                    "displayValue": "5/4",
+                    "alternateDisplayValue": "+125",
+                    "decimal": 2.25,
+                    "fraction": "5/4",
+                    "american": "+125"
+                  },
+                  "moneyLine": {
+                    "value": 4.9,
+                    "displayValue": "39/10",
+                    "alternateDisplayValue": "+390",
+                    "decimal": 4.9,
+                    "fraction": "39/10",
+                    "american": "+390"
+                  }
+                },
+                "team": {
+                  "id": "360",
+                  "name": "Manchester United",
+                  "abbreviation": "MAN",
+                  "displayName": "Manchester United",
+                  "shortDisplayName": "Man Utd"
+                }
+              },
+              "homeTeamOdds": {
+                "favorite": true,
+                "underdog": false,
+                "moneyLine": -165,
+                "spreadOdds": -180.0,
+                "open": {
+                  "favorite": true,
+                  "pointSpread": {
+                    "alternateDisplayValue": "-0.5",
+                    "american": "-0.5"
+                  },
+                  "spread": {
+                    "value": 1.55,
+                    "displayValue": "5/9",
+                    "alternateDisplayValue": "-180",
+                    "decimal": 1.55,
+                    "fraction": "5/9",
+                    "american": "-180"
+                  },
+                  "moneyLine": {
+                    "value": 1.6,
+                    "displayValue": "20/33",
+                    "alternateDisplayValue": "-165",
+                    "decimal": 1.6,
+                    "fraction": "20/33",
+                    "american": "-165"
+                  }
+                },
+                "current": {
+                  "pointSpread": {
+                    "alternateDisplayValue": "-0.5",
+                    "american": "-0.5"
+                  },
+                  "spread": {
+                    "value": 1.55,
+                    "displayValue": "5/9",
+                    "alternateDisplayValue": "-180",
+                    "decimal": 1.55,
+                    "fraction": "5/9",
+                    "american": "-180"
+                  },
+                  "moneyLine": {
+                    "value": 1.6,
+                    "displayValue": "20/33",
+                    "alternateDisplayValue": "-165",
+                    "decimal": 1.6,
+                    "fraction": "20/33",
+                    "american": "-165"
+                  }
+                },
+                "team": {
+                  "id": "331",
+                  "name": "Brighton & Hove Albion",
+                  "abbreviation": "BHA",
+                  "displayName": "Brighton & Hove Albion",
+                  "shortDisplayName": "Brighton"
+                }
+              },
+              "drawOdds": {
+                "moneyLine": 330.0
+              },
+              "links": [
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "home",
+                    "desktop",
+                    "bets",
+                    "draftkings"
+                  ],
+                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258560%3Foutcomes%3D0ML87831781_1",
+                  "text": "Home Bet",
+                  "shortText": "Home Bet",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "away",
+                    "desktop",
+                    "bets",
+                    "draftkings"
+                  ],
+                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258560%3Foutcomes%3D0ML87831781_3",
+                  "text": "Away Bet",
+                  "shortText": "Away Bet",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "draw",
+                    "desktop",
+                    "bets",
+                    "draftkings"
+                  ],
+                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258560%3Foutcomes%3D0ML87831781_2",
+                  "text": "Draw Bet",
+                  "shortText": "Draw Bet",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "homeSpread",
+                    "desktop",
+                    "bets"
+                  ],
+                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258560%3Foutcomes%3D0HC87831839N50_1",
+                  "text": "Home Point Spread",
+                  "shortText": "Home Point Spread",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "awaySpread",
+                    "desktop",
+                    "bets"
+                  ],
+                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258560%3Foutcomes%3D0HC87831839P50_3",
+                  "text": "Away Point Spread",
+                  "shortText": "Away Point Spread",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "over",
+                    "desktop",
+                    "bets"
+                  ],
+                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258560%3Foutcomes%3D0OU87831834O350_1",
+                  "text": "Over Odds",
+                  "shortText": "Over Odds",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "under",
+                    "desktop",
+                    "bets"
+                  ],
+                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258560%3Foutcomes%3D0OU87831834U350_3",
+                  "text": "Under Odds",
+                  "shortText": "Under Odds",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "game",
+                    "desktop",
+                    "bets"
+                  ],
+                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258560",
+                  "text": "Game",
+                  "shortText": "Game",
+                  "isExternal": true,
+                  "isPremium": false
+                }
+              ]
+            },
+            {
+              "provider": {
                 "id": "2000",
                 "name": "Bet 365",
                 "priority": 0
@@ -2203,7 +2441,7 @@
               "description": "Brighton and Hove Albion vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 152.0,
-              "numberAvailable": 325,
+              "numberAvailable": 322,
               "totalPostings": 105,
               "links": [
                 {
@@ -2758,8 +2996,8 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 8513.0,
               "startingPrice": 110.0,
-              "numberAvailable": 5508,
-              "totalPostings": 1948,
+              "numberAvailable": 5517,
+              "totalPostings": 1953,
               "links": [
                 {
                   "rel": [
@@ -4072,7 +4310,7 @@
               "description": "Aston Villa vs Manchester United",
               "maxPrice": 5206.0,
               "startingPrice": 212.0,
-              "numberAvailable": 1496,
+              "numberAvailable": 1491,
               "totalPostings": 356,
               "links": [
                 {
@@ -4962,8 +5200,8 @@
               "description": "Champions League - Manchester United vs Bayern Munich",
               "maxPrice": 18452.0,
               "startingPrice": 220.0,
-              "numberAvailable": 4214,
-              "totalPostings": 1439,
+              "numberAvailable": 4200,
+              "totalPostings": 1437,
               "links": [
                 {
                   "rel": [
@@ -5539,7 +5777,7 @@
               "description": "Manchester United vs Liverpool",
               "maxPrice": 15321.0,
               "startingPrice": 247.0,
-              "numberAvailable": 5361,
+              "numberAvailable": 5355,
               "totalPostings": 1896,
               "links": [
                 {
@@ -6660,8 +6898,8 @@
               "description": "Brentford vs Manchester United",
               "maxPrice": 8713.0,
               "startingPrice": 532.0,
-              "numberAvailable": 303,
-              "totalPostings": 107,
+              "numberAvailable": 304,
+              "totalPostings": 108,
               "links": [
                 {
                   "rel": [
@@ -7215,8 +7453,8 @@
               "description": "Manchester United vs Chelsea (Matchweek 24, Feb 5-8)",
               "maxPrice": 17355.0,
               "startingPrice": 179.0,
-              "numberAvailable": 5046,
-              "totalPostings": 1731,
+              "numberAvailable": 5039,
+              "totalPostings": 1732,
               "links": [
                 {
                   "rel": [
