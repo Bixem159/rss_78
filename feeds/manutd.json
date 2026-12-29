@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-28T20:27:48.298640+00:00",
+  "updatedAt": "2026-12-29T04:04:17.018446+00:00",
   "events": [
     {
       "id": "401879188",
@@ -335,7 +335,7 @@
                 "name": "DraftKings",
                 "priority": 1
               },
-              "details": "MAN -170",
+              "details": "MAN -175",
               "overUnder": 2.5,
               "spread": -0.5,
               "awayTeamOdds": {
@@ -399,7 +399,7 @@
               "homeTeamOdds": {
                 "favorite": true,
                 "underdog": false,
-                "moneyLine": -170,
+                "moneyLine": -175,
                 "spreadOdds": -190.0,
                 "open": {
                   "favorite": true,
@@ -438,12 +438,12 @@
                     "american": "-190"
                   },
                   "moneyLine": {
-                    "value": 1.58,
-                    "displayValue": "10/17",
-                    "alternateDisplayValue": "-170",
-                    "decimal": 1.58,
-                    "fraction": "10/17",
-                    "american": "-170"
+                    "value": 1.57,
+                    "displayValue": "4/7",
+                    "alternateDisplayValue": "-175",
+                    "decimal": 1.57,
+                    "fraction": "4/7",
+                    "american": "-175"
                   }
                 },
                 "team": {
@@ -455,7 +455,7 @@
                 }
               },
               "drawOdds": {
-                "moneyLine": 340.0
+                "moneyLine": 350.0
               },
               "links": [
                 {
@@ -672,8 +672,8 @@
               "description": "Manchester United vs Sunderland",
               "maxPrice": 6716.0,
               "startingPrice": 129.0,
-              "numberAvailable": 4727,
-              "totalPostings": 1655,
+              "numberAvailable": 3845,
+              "totalPostings": 1311,
               "links": [
                 {
                   "rel": [
@@ -1551,8 +1551,8 @@
               "description": "Brighton and Hove Albion vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 140.0,
-              "numberAvailable": 323,
-              "totalPostings": 106,
+              "numberAvailable": 325,
+              "totalPostings": 108,
               "links": [
                 {
                   "rel": [
@@ -2106,8 +2106,8 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 8513.0,
               "startingPrice": 119.0,
-              "numberAvailable": 5526,
-              "totalPostings": 1965,
+              "numberAvailable": 5504,
+              "totalPostings": 1952,
               "links": [
                 {
                   "rel": [
@@ -4310,8 +4310,8 @@
               "description": "Champions League - Manchester United vs Bayern Munich",
               "maxPrice": 18403.0,
               "startingPrice": 253.0,
-              "numberAvailable": 4150,
-              "totalPostings": 1416,
+              "numberAvailable": 4152,
+              "totalPostings": 1417,
               "links": [
                 {
                   "rel": [
@@ -4887,8 +4887,8 @@
               "description": "Manchester United vs Liverpool",
               "maxPrice": 15321.0,
               "startingPrice": 247.0,
-              "numberAvailable": 4965,
-              "totalPostings": 1704,
+              "numberAvailable": 5090,
+              "totalPostings": 1767,
               "links": [
                 {
                   "rel": [
@@ -8721,11 +8721,11 @@
           "tickets": [
             {
               "id": "7188923",
-              "summary": "Tickets as low as $120",
+              "summary": "Tickets as low as $111",
               "description": "Sunderland vs Manchester United (Matchweek 28, Mar 2-4)",
               "maxPrice": 5432.0,
-              "startingPrice": 120.0,
-              "numberAvailable": 437,
+              "startingPrice": 111.0,
+              "numberAvailable": 436,
               "totalPostings": 138,
               "links": [
                 {
