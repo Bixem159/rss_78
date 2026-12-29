@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-29T14:13:54.144534+00:00",
+  "updatedAt": "2026-12-29T21:58:14.165546+00:00",
   "events": [
     {
       "id": "401879188",
@@ -582,8 +582,8 @@
                   "shortDisplayName": "Sunderland"
                 },
                 "odds": {
-                  "summary": "17/4",
-                  "value": 5.25,
+                  "summary": "9/2",
+                  "value": 5.5,
                   "handicap": 0.0
                 }
               },
@@ -596,8 +596,8 @@
                   "shortDisplayName": "Man Utd"
                 },
                 "odds": {
-                  "summary": "3/5",
-                  "value": 1.6,
+                  "summary": "4/7",
+                  "value": 1.571,
                   "handicap": 0.0
                 }
               },
@@ -615,7 +615,7 @@
                     "bets",
                     "bet-365"
                   ],
-                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=206330113-715784330~3/5",
+                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=206330113-715784330~4/7",
                   "text": "Home Bet",
                   "shortText": "Home Bet",
                   "isExternal": true,
@@ -629,7 +629,7 @@
                     "bets",
                     "bet-365"
                   ],
-                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=206330113-715784335~17/4",
+                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=206330113-715784335~9/2",
                   "text": "Away Bet",
                   "shortText": "Away Bet",
                   "isExternal": true,
@@ -668,12 +668,12 @@
           "tickets": [
             {
               "id": "7188741",
-              "summary": "Tickets as low as $129",
+              "summary": "Tickets as low as $126",
               "description": "Manchester United vs Sunderland",
               "maxPrice": 6716.0,
-              "startingPrice": 129.0,
-              "numberAvailable": 3581,
-              "totalPostings": 1190,
+              "startingPrice": 126.0,
+              "numberAvailable": 3488,
+              "totalPostings": 1155,
               "links": [
                 {
                   "rel": [
@@ -1551,8 +1551,8 @@
               "description": "Brighton and Hove Albion vs Manchester United",
               "maxPrice": 5432.0,
               "startingPrice": 140.0,
-              "numberAvailable": 311,
-              "totalPostings": 106,
+              "numberAvailable": 271,
+              "totalPostings": 96,
               "links": [
                 {
                   "rel": [
@@ -2106,8 +2106,8 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 8513.0,
               "startingPrice": 119.0,
-              "numberAvailable": 6747,
-              "totalPostings": 2459,
+              "numberAvailable": 6731,
+              "totalPostings": 2452,
               "links": [
                 {
                   "rel": [
@@ -2622,7 +2622,7 @@
                 "name": "DraftKings",
                 "priority": 1
               },
-              "details": "CHE -110",
+              "details": "CHE -115",
               "overUnder": 3.5,
               "spread": -0.5,
               "awayTeamOdds": {
@@ -2686,7 +2686,7 @@
               "homeTeamOdds": {
                 "favorite": true,
                 "underdog": false,
-                "moneyLine": -110,
+                "moneyLine": -115,
                 "spreadOdds": -125.0,
                 "open": {
                   "favorite": true,
@@ -2725,12 +2725,12 @@
                     "american": "-125"
                   },
                   "moneyLine": {
-                    "value": 1.9,
-                    "displayValue": "10/11",
-                    "alternateDisplayValue": "-110",
-                    "decimal": 1.9,
-                    "fraction": "10/11",
-                    "american": "-110"
+                    "value": 1.86,
+                    "displayValue": "20/23",
+                    "alternateDisplayValue": "-115",
+                    "decimal": 1.86,
+                    "fraction": "20/23",
+                    "american": "-115"
                   }
                 },
                 "team": {
@@ -3420,8 +3420,8 @@
               "description": "Aston Villa vs Manchester United",
               "maxPrice": 5206.0,
               "startingPrice": 212.0,
-              "numberAvailable": 1513,
-              "totalPostings": 363,
+              "numberAvailable": 1506,
+              "totalPostings": 359,
               "links": [
                 {
                   "rel": [
@@ -4306,12 +4306,12 @@
           "tickets": [
             {
               "id": "7505345",
-              "summary": "Tickets as low as $253",
+              "summary": "Tickets as low as $252",
               "description": "Champions League - Manchester United vs Bayern Munich",
-              "maxPrice": 18428.0,
-              "startingPrice": 253.0,
-              "numberAvailable": 4328,
-              "totalPostings": 1494,
+              "maxPrice": 10215.0,
+              "startingPrice": 252.0,
+              "numberAvailable": 4314,
+              "totalPostings": 1490,
               "links": [
                 {
                   "rel": [
@@ -4883,12 +4883,12 @@
           "tickets": [
             {
               "id": "7188811",
-              "summary": "Tickets as low as $247",
+              "summary": "Tickets as low as $256",
               "description": "Manchester United vs Liverpool",
               "maxPrice": 15321.0,
-              "startingPrice": 247.0,
-              "numberAvailable": 5069,
-              "totalPostings": 1757,
+              "startingPrice": 256.0,
+              "numberAvailable": 5075,
+              "totalPostings": 1760,
               "links": [
                 {
                   "rel": [
@@ -5449,12 +5449,12 @@
           "tickets": [
             {
               "id": "7515814",
-              "summary": "Tickets as low as $230",
+              "summary": "Tickets as low as $243",
               "description": "Champions League - Villarreal CF vs Manchester United",
               "maxPrice": 5238.0,
-              "startingPrice": 230.0,
-              "numberAvailable": 123,
-              "totalPostings": 49,
+              "startingPrice": 243.0,
+              "numberAvailable": 122,
+              "totalPostings": 48,
               "links": [
                 {
                   "rel": [
@@ -6563,8 +6563,8 @@
               "description": "Manchester United vs Chelsea (Matchweek 24, Feb 5-8)",
               "maxPrice": 17355.0,
               "startingPrice": 179.0,
-              "numberAvailable": 5013,
-              "totalPostings": 1722,
+              "numberAvailable": 5704,
+              "totalPostings": 2017,
               "links": [
                 {
                   "rel": [
