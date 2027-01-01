@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2027-01-01T04:37:38.836604+00:00",
+  "updatedAt": "2027-01-01T14:10:20.101936+00:00",
   "events": [
     {
       "id": "401878728",
@@ -335,13 +335,13 @@
                 "name": "DraftKings",
                 "priority": 1
               },
-              "details": "BHA -125",
+              "details": "BHA -120",
               "overUnder": 3.5,
               "spread": -0.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
-                "moneyLine": 290,
+                "moneyLine": 295,
                 "spreadOdds": -105.0,
                 "open": {
                   "favorite": false,
@@ -380,12 +380,12 @@
                     "american": "-105"
                   },
                   "moneyLine": {
-                    "value": 3.9,
-                    "displayValue": "29/10",
-                    "alternateDisplayValue": "+290",
-                    "decimal": 3.9,
-                    "fraction": "29/10",
-                    "american": "+290"
+                    "value": 3.95,
+                    "displayValue": "59/20",
+                    "alternateDisplayValue": "+295",
+                    "decimal": 3.95,
+                    "fraction": "59/20",
+                    "american": "+295"
                   }
                 },
                 "team": {
@@ -399,8 +399,8 @@
               "homeTeamOdds": {
                 "favorite": true,
                 "underdog": false,
-                "moneyLine": -125,
-                "spreadOdds": -135.0,
+                "moneyLine": -120,
+                "spreadOdds": -130.0,
                 "open": {
                   "favorite": true,
                   "pointSpread": {
@@ -430,20 +430,20 @@
                     "american": "-0.5"
                   },
                   "spread": {
-                    "value": 1.74,
-                    "displayValue": "20/27",
-                    "alternateDisplayValue": "-135",
-                    "decimal": 1.74,
-                    "fraction": "20/27",
-                    "american": "-135"
+                    "value": 1.76,
+                    "displayValue": "10/13",
+                    "alternateDisplayValue": "-130",
+                    "decimal": 1.76,
+                    "fraction": "10/13",
+                    "american": "-130"
                   },
                   "moneyLine": {
-                    "value": 1.8,
-                    "displayValue": "4/5",
-                    "alternateDisplayValue": "-125",
-                    "decimal": 1.8,
-                    "fraction": "4/5",
-                    "american": "-125"
+                    "value": 1.83,
+                    "displayValue": "5/6",
+                    "alternateDisplayValue": "-120",
+                    "decimal": 1.83,
+                    "fraction": "5/6",
+                    "american": "-120"
                   }
                 },
                 "team": {
@@ -455,7 +455,7 @@
                 }
               },
               "drawOdds": {
-                "moneyLine": 320.0
+                "moneyLine": 300.0
               },
               "links": [
                 {
@@ -596,14 +596,14 @@
                   "shortDisplayName": "Brighton"
                 },
                 "odds": {
-                  "summary": "5/6",
-                  "value": 1.833,
+                  "summary": "17/20",
+                  "value": 1.85,
                   "handicap": 0.0
                 }
               },
               "drawOdds": {
-                "summary": "3/1",
-                "value": 4.0,
+                "summary": "29/10",
+                "value": 3.9,
                 "handicap": 0.0
               },
               "links": [
@@ -615,7 +615,7 @@
                     "bets",
                     "bet-365"
                   ],
-                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=206464087-735210618~5/6",
+                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=206464087-735210618~17/20",
                   "text": "Home Bet",
                   "shortText": "Home Bet",
                   "isExternal": true,
@@ -643,7 +643,7 @@
                     "bets",
                     "bet-365"
                   ],
-                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=206464087-735210620~3/1",
+                  "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=206464087-735210620~29/10",
                   "text": "Draw Bet",
                   "shortText": "Draw Bet",
                   "isExternal": true,
@@ -1562,8 +1562,8 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 24054.0,
               "startingPrice": 118.0,
-              "numberAvailable": 6715,
-              "totalPostings": 2457,
+              "numberAvailable": 6744,
+              "totalPostings": 2470,
               "links": [
                 {
                   "rel": [
@@ -2876,8 +2876,8 @@
               "description": "Aston Villa vs Manchester United",
               "maxPrice": 5206.0,
               "startingPrice": 172.0,
-              "numberAvailable": 1544,
-              "totalPostings": 376,
+              "numberAvailable": 1546,
+              "totalPostings": 378,
               "links": [
                 {
                   "rel": [
@@ -3764,10 +3764,10 @@
               "id": "7505345",
               "summary": "Tickets as low as $236",
               "description": "Champions League - Manchester United vs Bayern Munich",
-              "maxPrice": 17390.0,
+              "maxPrice": 17358.0,
               "startingPrice": 236.0,
-              "numberAvailable": 4291,
-              "totalPostings": 1479,
+              "numberAvailable": 4301,
+              "totalPostings": 1483,
               "links": [
                 {
                   "rel": [
@@ -4339,12 +4339,12 @@
           "tickets": [
             {
               "id": "7188811",
-              "summary": "Tickets as low as $256",
+              "summary": "Tickets as low as $290",
               "description": "Manchester United vs Liverpool",
               "maxPrice": 15321.0,
-              "startingPrice": 256.0,
-              "numberAvailable": 5076,
-              "totalPostings": 1757,
+              "startingPrice": 290.0,
+              "numberAvailable": 5078,
+              "totalPostings": 1758,
               "links": [
                 {
                   "rel": [
@@ -8181,8 +8181,8 @@
               "description": "Sunderland vs Manchester United (Matchweek 28, Mar 2-4)",
               "maxPrice": 5432.0,
               "startingPrice": 110.0,
-              "numberAvailable": 451,
-              "totalPostings": 141,
+              "numberAvailable": 457,
+              "totalPostings": 143,
               "links": [
                 {
                   "rel": [
