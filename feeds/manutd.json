@@ -1,7 +1,7 @@
 {
   "team": "Manchester United",
   "teamId": "360",
-  "updatedAt": "2026-12-31T22:57:06.352999+00:00",
+  "updatedAt": "2027-01-01T04:37:38.836604+00:00",
   "events": [
     {
       "id": "401878728",
@@ -1562,8 +1562,8 @@
               "description": "Manchester United vs Newcastle United",
               "maxPrice": 24054.0,
               "startingPrice": 118.0,
-              "numberAvailable": 6706,
-              "totalPostings": 2454,
+              "numberAvailable": 6715,
+              "totalPostings": 2457,
               "links": [
                 {
                   "rel": [
@@ -2876,8 +2876,8 @@
               "description": "Aston Villa vs Manchester United",
               "maxPrice": 5206.0,
               "startingPrice": 172.0,
-              "numberAvailable": 1547,
-              "totalPostings": 377,
+              "numberAvailable": 1544,
+              "totalPostings": 376,
               "links": [
                 {
                   "rel": [
@@ -3766,8 +3766,8 @@
               "description": "Champions League - Manchester United vs Bayern Munich",
               "maxPrice": 17390.0,
               "startingPrice": 236.0,
-              "numberAvailable": 4297,
-              "totalPostings": 1484,
+              "numberAvailable": 4291,
+              "totalPostings": 1479,
               "links": [
                 {
                   "rel": [
@@ -4343,8 +4343,8 @@
               "description": "Manchester United vs Liverpool",
               "maxPrice": 15321.0,
               "startingPrice": 256.0,
-              "numberAvailable": 5072,
-              "totalPostings": 1758,
+              "numberAvailable": 5076,
+              "totalPostings": 1757,
               "links": [
                 {
                   "rel": [
